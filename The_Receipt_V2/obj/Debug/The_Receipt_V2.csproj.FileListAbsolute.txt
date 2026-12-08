@@ -1,0 +1,7 @@
+C:\Users\Thapelo\OneDrive\Documents\Campus Tuck Shop Till\The_Receipt_V2\bin\Debug\The_Receipt_V2.exe.config
+C:\Users\Thapelo\OneDrive\Documents\Campus Tuck Shop Till\The_Receipt_V2\bin\Debug\The_Receipt_V2.exe
+C:\Users\Thapelo\OneDrive\Documents\Campus Tuck Shop Till\The_Receipt_V2\bin\Debug\The_Receipt_V2.pdb
+C:\Users\Thapelo\OneDrive\Documents\Campus Tuck Shop Till\The_Receipt_V2\obj\Debug\The_Receipt_V2.csproj.AssemblyReference.cache
+C:\Users\Thapelo\OneDrive\Documents\Campus Tuck Shop Till\The_Receipt_V2\obj\Debug\The_Receipt_V2.csproj.CoreCompileInputs.cache
+C:\Users\Thapelo\OneDrive\Documents\Campus Tuck Shop Till\The_Receipt_V2\obj\Debug\The_Receipt_V2.exe
+C:\Users\Thapelo\OneDrive\Documents\Campus Tuck Shop Till\The_Receipt_V2\obj\Debug\The_Receipt_V2.pdb
